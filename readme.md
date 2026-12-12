@@ -102,6 +102,9 @@ The project includes visualizations covering:
 - Price versus availability.
 
 Charts are saved in the `visualizations/` directory.
+### NYC Airbnb Analysis Dashboard
+
+![NYC Airbnb Dashboard](visualizations/NYC_Airbnb_Complete_Dashboard.png)
 
 ## How to Run This Project
 
